@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+ul{
+    list-style: none;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: #1e293b;
+    color: white;
+}
+nav ul{
+    display: flex;
+    gap: 30px;
+}
+
+nav a{
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #38bdf8;
+}
+.hero{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(
+        rgba(30,41,59,0.8),
+        rgba(30,41,59,0.8)
+    ),
+    url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200");
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero-content{
+    max-width: 700px;
+}
+
+.hero h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #38bdf8;
+    color: white;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    transform: translateY(-3px);
+}
+
+.about{
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.about h2{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #1e293b;
+}
+
+.about-text{
+    max-width: 700px;
+    margin: 0 auto 50px;
+    color: #555;
+}
+
+.about-cards{
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card{
+    background-color: white;
+
+    width: 300px;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+.card h3{
+    margin-bottom: 15px;
+    color: #1e293b;
+}
+.events{
+    padding:80px 10%;
+    background:#f8fafc;
+    text-align:center;
+}
+
+.events h2{
+    font-size:2.5rem;
+    margin-bottom:40px;
+    color:#1e293b;
+}
+
+.events-container{
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+}
+
+.event-card{
+    background:white;
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+}
+
+.event-card:hover{
+    transform:translateY(-8px);
+}
+
+.event-card h3{
+    margin-bottom:15px;
+}
+.contact{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.contact h2{
+    font-size:2.5rem;
+    margin-bottom:40px;
+    color:#1e293b;
+}
+
+.contact-form{
+    max-width:600px;
+    margin:auto;
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    font-size:1rem;
+
+    font-family:inherit;
+}
+
+.contact-form button{
+    border:none;
+
+    padding:15px;
+
+    background:#38bdf8;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    background:#0ea5e9;
+}
+footer{
+    background:#1e293b;
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+}
+@media (max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:2rem;
+    }
+
+    .about h2,
+    .events h2,
+    .contact h2{
+        font-size:2rem;
+    }
+}
